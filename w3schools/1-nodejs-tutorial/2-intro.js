@@ -1,0 +1,13 @@
+// Load the filesystem module
+const fs = require('fs');
+
+// Read file asynchronously
+fs.readFile('2-myfile.txt', 'utf8', (err, data) => {
+  if (err) {
+    console.error('Error reading file: ' + err);
+    return;
+  }
+  console.log('File content: ' + data);
+});
+
+console.log('Reading file... (this runs first!)');
